@@ -197,7 +197,7 @@ if (visitHome) {
 <button onClick={() => setVisitHome(true)}>Visit Home</button>;
 ```
 
-### 6
+### 6 useLocation()------------------------------
 ```js 
 import { useLocation } from "react-router-dom";
 
