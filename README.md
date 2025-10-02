@@ -178,12 +178,14 @@ return (
 
 ### 5. 404 page ----------------------------------
 
+```js
 {
 path: "\*",
 //element: <h1>404 Pages</h1>,
 //element: <NotFound></NotFound>
 Component: NotFound,
 },
+```
 
 ### reate --> Navigrate() ------------------
 
@@ -198,7 +200,8 @@ if (visitHome) {
 ```
 
 ### 6 useLocation()------------------------------
-```js 
+
+```js
 import { useLocation } from "react-router-dom";
 
 const MyComponent = () => {
@@ -228,3 +231,4 @@ export default MyComponent;
   state: null,            // navigate এর সময় data পাঠালে এখানে থাকবে
   key: "abc123"           // unique key (প্রতি location change এ নতুন হয়)
 }
+```
