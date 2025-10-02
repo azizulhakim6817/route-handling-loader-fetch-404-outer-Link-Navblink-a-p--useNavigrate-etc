@@ -1,0 +1,19 @@
+.style {
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px;
+}
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 30px;
+}
+
+.active{
+  background-color: blueviolet;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 8px;
+}
